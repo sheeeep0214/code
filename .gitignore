@@ -1,0 +1,7 @@
+.vscode/
+.DS_Store
+*.exe
+*.out
+*.o
+test.c
+test.cpp
